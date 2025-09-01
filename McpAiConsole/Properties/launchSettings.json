@@ -1,0 +1,15 @@
+{
+  "profiles": {
+    "McpAiConsole": {
+      "commandName": "Project",
+      "environmentVariables": {
+        "MCP_PIPE": "mcp_aquality",
+        "OPENAI_BASE": "http://localhost:1234/v1",
+        "OPENAI_API_KEY": "lm-studio",
+        "OPENAI_MODEL": "gpt-oss-20b",
+        "APP_DEBUG": "1",
+        "MCP_DEBUG": "1"
+      }
+    }
+  }
+}

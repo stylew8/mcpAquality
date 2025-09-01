@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "McpAqualitySelenium.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "..\\McpAiConsole\\McpAiConsole.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

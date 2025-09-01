@@ -1,0 +1,38 @@
+{
+  "browserName": "chrome",
+  "timeouts": {
+    "implicit": 0,
+    "pageLoad": 60,
+    "script": 30,
+    "condition": 5
+  },
+  "retry": {
+    "interval": 0.5,
+    "timeout": 3
+  },
+  "screenshot": {
+    "save": false
+  },
+  "elementState": {
+    "timeout": 5
+  },
+  "window": {
+    "maximize": true
+  },
+  "logging": {
+    "logLevel": "info"
+  },
+  "driverSettings": {
+    "isRemote": false,
+    "remoteConnectionUrl": "",
+    "downloadDir": ""
+  },
+  "chrome": {
+    "headless": true,
+    "arguments": [
+      "--disable-gpu",
+      "--no-sandbox",
+      "--disable-dev-shm-usage"
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+C:\Users\vania\Desktop\ai agent\McpAiConsole\obj\Debug\net9.0\McpAiConsole.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vania\Desktop\ai agent\McpAiConsole\obj\Debug\net9.0\McpAiConsole.AssemblyInfoInputs.cache
+C:\Users\vania\Desktop\ai agent\McpAiConsole\obj\Debug\net9.0\McpAiConsole.AssemblyInfo.cs
+C:\Users\vania\Desktop\ai agent\McpAiConsole\obj\Debug\net9.0\McpAiConsole.csproj.CoreCompileInputs.cache
+C:\Users\vania\Desktop\ai agent\McpAiConsole\bin\Debug\net9.0\McpAiConsole.exe
+C:\Users\vania\Desktop\ai agent\McpAiConsole\obj\Debug\net9.0\McpAiConsole.dll
+C:\Users\vania\Desktop\ai agent\McpAiConsole\obj\Debug\net9.0\refint\McpAiConsole.dll
+C:\Users\vania\Desktop\ai agent\McpAiConsole\obj\Debug\net9.0\McpAiConsole.pdb
+C:\Users\vania\Desktop\ai agent\McpAiConsole\bin\Debug\net9.0\McpAiConsole.deps.json
+C:\Users\vania\Desktop\ai agent\McpAiConsole\bin\Debug\net9.0\McpAiConsole.runtimeconfig.json
+C:\Users\vania\Desktop\ai agent\McpAiConsole\bin\Debug\net9.0\McpAiConsole.dll
+C:\Users\vania\Desktop\ai agent\McpAiConsole\bin\Debug\net9.0\McpAiConsole.pdb
+C:\Users\vania\Desktop\ai agent\McpAiConsole\obj\Debug\net9.0\McpAiConsole.genruntimeconfig.cache
+C:\Users\vania\Desktop\ai agent\McpAiConsole\obj\Debug\net9.0\ref\McpAiConsole.dll
+C:\Users\vania\Desktop\mcp-test\McpAiConsole\bin\Debug\net9.0\McpAiConsole.exe
+C:\Users\vania\Desktop\mcp-test\McpAiConsole\bin\Debug\net9.0\McpAiConsole.deps.json
+C:\Users\vania\Desktop\mcp-test\McpAiConsole\bin\Debug\net9.0\McpAiConsole.runtimeconfig.json
+C:\Users\vania\Desktop\mcp-test\McpAiConsole\bin\Debug\net9.0\McpAiConsole.dll
+C:\Users\vania\Desktop\mcp-test\McpAiConsole\bin\Debug\net9.0\McpAiConsole.pdb
+C:\Users\vania\Desktop\mcp-test\McpAiConsole\obj\Debug\net9.0\McpAiConsole.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vania\Desktop\mcp-test\McpAiConsole\obj\Debug\net9.0\McpAiConsole.AssemblyInfoInputs.cache
+C:\Users\vania\Desktop\mcp-test\McpAiConsole\obj\Debug\net9.0\McpAiConsole.AssemblyInfo.cs
+C:\Users\vania\Desktop\mcp-test\McpAiConsole\obj\Debug\net9.0\McpAiConsole.csproj.CoreCompileInputs.cache
+C:\Users\vania\Desktop\mcp-test\McpAiConsole\obj\Debug\net9.0\McpAiConsole.sourcelink.json
+C:\Users\vania\Desktop\mcp-test\McpAiConsole\obj\Debug\net9.0\McpAiConsole.dll
+C:\Users\vania\Desktop\mcp-test\McpAiConsole\obj\Debug\net9.0\refint\McpAiConsole.dll
+C:\Users\vania\Desktop\mcp-test\McpAiConsole\obj\Debug\net9.0\McpAiConsole.pdb
+C:\Users\vania\Desktop\mcp-test\McpAiConsole\obj\Debug\net9.0\McpAiConsole.genruntimeconfig.cache
+C:\Users\vania\Desktop\mcp-test\McpAiConsole\obj\Debug\net9.0\ref\McpAiConsole.dll

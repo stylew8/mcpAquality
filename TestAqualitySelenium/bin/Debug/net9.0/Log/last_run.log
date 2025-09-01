@@ -1,0 +1,189 @@
+2025-08-28T13:22:09.2638979Z [startup] PID=24592, BaseDir=C:\Users\vania\Desktop\ai agent\TestAqualitySelenium\bin\Debug\net9.0\
+2025-08-28T13:22:09.2678025Z [startup] debug=off logFile=C:\Users\vania\Desktop\ai agent\TestAqualitySelenium\bin\Debug\net9.0\logs\mcp_server_20250828_132209.log
+2025-08-28T13:22:09.2810944Z [tools] session.start, session.close, page.goto, page.waitFor, element.click, element.type, element.text, page.screenshot, page.html
+2025-08-28T13:22:09.2818366Z [startup] NamedPipe transport on \\.\pipe\mcp_aquality — waiting client...
+2025-08-28T13:24:05.0886546Z [startup] PID=4716, BaseDir=C:\Users\vania\Desktop\ai agent\TestAqualitySelenium\bin\Debug\net9.0\
+2025-08-28T13:24:05.0902594Z [startup] debug=off logFile=C:\Users\vania\Desktop\ai agent\TestAqualitySelenium\bin\Debug\net9.0\logs\mcp_server_20250828_132405.log
+2025-08-28T13:24:05.1022987Z [tools] session.start, session.close, page.goto, page.waitFor, element.click, element.type, element.text, page.screenshot, page.html
+2025-08-28T13:24:05.1031009Z [startup] NamedPipe transport on \\.\pipe\mcp_aquality — waiting client...
+2025-08-28T13:24:30.2679468Z [startup] PID=3496, BaseDir=C:\Users\vania\Desktop\ai agent\TestAqualitySelenium\bin\Debug\net9.0\
+2025-08-28T13:24:30.2697050Z [startup] debug=off logFile=C:\Users\vania\Desktop\ai agent\TestAqualitySelenium\bin\Debug\net9.0\logs\mcp_server_20250828_132430.log
+2025-08-28T13:24:30.2836546Z [tools] session.start, session.close, page.goto, page.waitFor, element.click, element.type, element.text, page.screenshot, page.html
+2025-08-28T13:24:30.2845044Z [startup] NamedPipe transport on \\.\pipe\mcp_aquality — waiting client...
+2025-08-28T13:27:48.8504276Z [startup] PID=24588, BaseDir=C:\Users\vania\Desktop\ai agent\TestAqualitySelenium\bin\Debug\net9.0\
+2025-08-28T13:27:48.8521145Z [startup] debug=off logFile=C:\Users\vania\Desktop\ai agent\TestAqualitySelenium\bin\Debug\net9.0\logs\mcp_server_20250828_132748.log
+2025-08-28T13:27:48.8636730Z [tools] session.start, session.close, page.goto, page.waitFor, element.click, element.type, element.text, page.screenshot, page.html
+2025-08-28T13:27:48.8645130Z [startup] NamedPipe transport on \\.\pipe\mcp_aquality — waiting client...
+2025-08-28T13:42:57.0171946Z [startup] PID=8648, BaseDir=C:\Users\vania\Desktop\ai agent\TestAqualitySelenium\bin\Debug\net9.0\
+2025-08-28T13:42:57.0189985Z [startup] debug=off logFile=C:\Users\vania\Desktop\ai agent\TestAqualitySelenium\bin\Debug\net9.0\logs\mcp_server_20250828_134256.log
+2025-08-28T13:42:57.0309733Z [tools] session.start, session.close, page.goto, page.waitFor, element.click, element.type, element.text, page.screenshot, page.html
+2025-08-28T13:42:57.0319194Z [startup] NamedPipe transport on \\.\pipe\mcp_aquality — waiting client...
+2025-08-28T13:43:44.2976179Z [startup] PID=23292, BaseDir=C:\Users\vania\Desktop\ai agent\TestAqualitySelenium\bin\Debug\net9.0\
+2025-08-28T13:43:44.2993170Z [startup] debug=off logFile=C:\Users\vania\Desktop\ai agent\TestAqualitySelenium\bin\Debug\net9.0\logs\mcp_server_20250828_134344.log
+2025-08-28T13:43:44.3108673Z [tools] session.start, session.close, page.goto, page.waitFor, element.click, element.type, element.text, page.screenshot, page.html
+2025-08-28T13:43:44.3116363Z [startup] NamedPipe transport on \\.\pipe\mcp_aquality — waiting client...
+2025-08-28T13:43:52.5391719Z [startup] PID=24592, BaseDir=C:\Users\vania\Desktop\ai agent\TestAqualitySelenium\bin\Debug\net9.0\
+2025-08-28T13:43:52.5408406Z [startup] debug=off logFile=C:\Users\vania\Desktop\ai agent\TestAqualitySelenium\bin\Debug\net9.0\logs\mcp_server_20250828_134352.log
+2025-08-28T13:43:52.5516710Z [tools] session.start, session.close, page.goto, page.waitFor, element.click, element.type, element.text, page.screenshot, page.html
+2025-08-28T13:43:52.5524423Z [startup] NamedPipe transport on \\.\pipe\mcp_aquality — waiting client...
+2025-08-28T15:29:15.6303325Z [startup] PID=27336, BaseDir=C:\Users\vania\Desktop\ai agent\TestAqualitySelenium\bin\Debug\net9.0\
+2025-08-28T15:29:15.6326171Z [startup] debug=off logFile=C:\Users\vania\Desktop\ai agent\TestAqualitySelenium\bin\Debug\net9.0\logs\mcp_server_20250828_152915.log
+2025-08-28T15:29:15.6442604Z [tools] session.start, session.close, page.goto, page.waitFor, element.click, element.type, element.text, page.screenshot, page.html
+2025-08-28T15:29:15.6451008Z [startup] NamedPipe transport on \\.\pipe\mcp_aquality — waiting client...
+2025-08-28T15:29:15.6697797Z [startup] NamedPipe client connected.
+2025-08-28T15:36:44.4488094Z [startup] PID=15068, BaseDir=C:\Users\vania\Desktop\ai agent\TestAqualitySelenium\bin\Debug\net9.0\
+2025-08-28T15:36:44.4506618Z [startup] debug=off logFile=C:\Users\vania\Desktop\ai agent\TestAqualitySelenium\bin\Debug\net9.0\logs\mcp_server_20250828_153644.log
+2025-08-28T15:36:44.4623815Z [tools] session.start, session.close, page.goto, page.waitFor, element.click, element.type, element.text, page.screenshot, page.html
+2025-08-28T15:36:44.4631017Z [startup] NamedPipe transport on \\.\pipe\mcp_aquality — waiting client...
+2025-08-28T15:36:44.6113001Z [startup] NamedPipe client connected.
+2025-08-28T15:44:42.4125355Z [shutdown] normal, uptime=00:07:57.7992168
+2025-08-28T15:47:13.0240169Z [startup] PID=11784, BaseDir=C:\Users\vania\Desktop\ai agent\TestAqualitySelenium\bin\Debug\net9.0\
+2025-08-28T15:47:13.0258179Z [startup] debug=off logFile=C:\Users\vania\Desktop\ai agent\TestAqualitySelenium\bin\Debug\net9.0\logs\mcp_server_20250828_154712.log
+2025-08-28T15:47:13.0422429Z [tools] session.start, session.close, page.goto, page.waitFor, element.click, element.type, element.text, page.screenshot, page.html
+2025-08-28T15:47:13.0431540Z [startup] NamedPipe transport on \\.\pipe\mcp_aquality — waiting client...
+2025-08-28T15:47:13.2339875Z [startup] NamedPipe client connected.
+2025-08-28T15:47:43.5851095Z [shutdown] normal, uptime=00:00:30.3494501
+2025-08-28T15:48:22.2171692Z [startup] PID=25940, BaseDir=C:\Users\vania\Desktop\ai agent\TestAqualitySelenium\bin\Debug\net9.0\
+2025-08-28T15:48:22.2191671Z [startup] debug=off logFile=C:\Users\vania\Desktop\ai agent\TestAqualitySelenium\bin\Debug\net9.0\logs\mcp_server_20250828_154822.log
+2025-08-28T15:48:22.2314835Z [tools] session.start, session.close, page.goto, page.waitFor, element.click, element.type, element.text, page.screenshot, page.html
+2025-08-28T15:48:22.2323278Z [startup] NamedPipe transport on \\.\pipe\mcp_aquality — waiting client...
+2025-08-28T15:48:22.4879817Z [startup] NamedPipe client connected.
+2025-08-28T15:48:52.7561670Z [shutdown] normal, uptime=00:00:30.2663488
+2025-08-28T15:51:11.2490871Z [startup] PID=29672, BaseDir=C:\Users\vania\Desktop\ai agent\TestAqualitySelenium\bin\Debug\net9.0\
+2025-08-28T15:51:11.2507198Z [startup] debug=off logFile=C:\Users\vania\Desktop\ai agent\TestAqualitySelenium\bin\Debug\net9.0\logs\mcp_server_20250828_155111.log
+2025-08-28T15:51:11.2626831Z [tools] session.start, session.close, page.goto, page.waitFor, element.click, element.type, element.text, page.screenshot, page.html
+2025-08-28T15:51:11.2635441Z [startup] NamedPipe transport on \\.\pipe\mcp_aquality — waiting client...
+2025-08-28T15:51:11.3557433Z [startup] NamedPipe client connected.
+2025-08-28T15:54:47.1142417Z [shutdown] normal, uptime=00:03:35.7566023
+2025-08-28T15:55:18.3967000Z [startup] PID=16380, BaseDir=C:\Users\vania\Desktop\ai agent\TestAqualitySelenium\bin\Debug\net9.0\
+2025-08-28T15:55:18.3984953Z [startup] debug=off logFile=C:\Users\vania\Desktop\ai agent\TestAqualitySelenium\bin\Debug\net9.0\logs\mcp_server_20250828_155518.log
+2025-08-28T15:55:18.4097032Z [tools] session.start, session.close, page.goto, page.waitFor, element.click, element.type, element.text, page.screenshot, page.html
+2025-08-28T15:55:18.4103555Z [startup] NamedPipe transport on \\.\pipe\mcp_aquality — waiting client...
+2025-08-28T15:55:18.9479356Z [startup] NamedPipe client connected.
+2025-08-28T15:55:44.4808961Z [shutdown] normal, uptime=00:00:25.5311476
+2025-08-28T15:55:49.0586230Z [startup] PID=26788, BaseDir=C:\Users\vania\Desktop\ai agent\TestAqualitySelenium\bin\Debug\net9.0\
+2025-08-28T15:55:49.0606238Z [startup] debug=off logFile=C:\Users\vania\Desktop\ai agent\TestAqualitySelenium\bin\Debug\net9.0\logs\mcp_server_20250828_155549.log
+2025-08-28T15:55:49.0723216Z [tools] session.start, session.close, page.goto, page.waitFor, element.click, element.type, element.text, page.screenshot, page.html
+2025-08-28T15:55:49.0729716Z [startup] NamedPipe transport on \\.\pipe\mcp_aquality — waiting client...
+2025-08-28T15:55:49.1641511Z [startup] NamedPipe client connected.
+2025-08-28T15:59:58.8262561Z [shutdown] normal, uptime=00:04:09.6601585
+2025-08-28T16:01:07.3874328Z [startup] PID=11736, BaseDir=C:\Users\vania\Desktop\ai agent\TestAqualitySelenium\bin\Debug\net9.0\
+2025-08-28T16:01:07.3894633Z [startup] debug=off logFile=C:\Users\vania\Desktop\ai agent\TestAqualitySelenium\bin\Debug\net9.0\logs\mcp_server_20250828_160107.log
+2025-08-28T16:01:07.4017113Z [tools] session.start, session.close, page.goto, page.waitFor, element.click, element.type, element.text, page.screenshot, page.html
+2025-08-28T16:01:07.4024873Z [startup] NamedPipe transport on \\.\pipe\mcp_aquality — waiting client...
+2025-08-28T16:01:07.9445875Z [startup] NamedPipe client connected.
+2025-08-28T16:02:53.0395461Z [shutdown] normal, uptime=00:01:45.0926941
+2025-08-28T16:14:31.2941794Z [startup] PID=25460, BaseDir=C:\Users\vania\Desktop\ai agent\TestAqualitySelenium\bin\Debug\net9.0\
+2025-08-28T16:14:31.2963139Z [startup] debug=off logFile=C:\Users\vania\Desktop\ai agent\TestAqualitySelenium\bin\Debug\net9.0\logs\mcp_server_20250828_161431.log
+2025-08-28T16:14:31.3079087Z [tools] session.start, session.close, page.goto, page.waitFor, element.click, element.type, element.text, page.screenshot, page.html
+2025-08-28T16:14:31.3089771Z [startup] NamedPipe transport on \\.\pipe\mcp_aquality — waiting client...
+2025-08-28T16:14:31.8591529Z [startup] NamedPipe client connected.
+2025-08-28T16:16:46.6894989Z [shutdown] normal, uptime=00:02:14.8282506
+2025-08-28T16:17:52.3558299Z [startup] PID=28140, BaseDir=C:\Users\vania\Desktop\ai agent\TestAqualitySelenium\bin\Debug\net9.0\
+2025-08-28T16:17:52.3575361Z [startup] debug=off logFile=C:\Users\vania\Desktop\ai agent\TestAqualitySelenium\bin\Debug\net9.0\logs\mcp_server_20250828_161752.log
+2025-08-28T16:17:52.3720226Z [tools] session.start, session.close, page.goto, page.waitFor, element.click, element.type, element.text, page.screenshot, page.html
+2025-08-28T16:17:52.3729778Z [startup] NamedPipe transport on \\.\pipe\mcp_aquality — waiting client...
+2025-08-28T16:17:52.4205557Z [startup] NamedPipe client connected.
+2025-08-28T16:18:20.8836238Z [shutdown] normal, uptime=00:00:28.4607766
+2025-09-01T07:50:47.8649606Z [startup] PID=5656, BaseDir=C:\Users\vania\Desktop\ai agent\TestAqualitySelenium\bin\Debug\net9.0\
+2025-09-01T07:50:47.8686028Z [startup] debug=off logFile=C:\Users\vania\Desktop\ai agent\TestAqualitySelenium\bin\Debug\net9.0\logs\mcp_server_20250901_075047.log
+2025-09-01T07:50:47.8810411Z [tools] session.start, session.close, page.goto, page.waitFor, element.click, element.type, element.text, page.screenshot, page.html
+2025-09-01T07:50:47.8817762Z [startup] NamedPipe transport on \\.\pipe\mcp_aquality — waiting client...
+2025-09-01T07:50:48.6928948Z [startup] NamedPipe client connected.
+2025-09-01T08:30:33.1377010Z [startup] PID=23952, BaseDir=C:\Users\vania\Desktop\ai agent\TestAqualitySelenium\bin\Debug\net9.0\
+2025-09-01T08:30:33.1399127Z [startup] debug=off logFile=C:\Users\vania\Desktop\ai agent\TestAqualitySelenium\bin\Debug\net9.0\logs\mcp_server_20250901_083033.log
+2025-09-01T08:30:33.1512423Z [tools] session.start, session.close, page.goto, page.waitFor, element.click, element.type, element.text, page.screenshot, page.html
+2025-09-01T08:30:33.1519316Z [startup] NamedPipe transport on \\.\pipe\mcp_aquality — waiting client...
+2025-09-01T08:30:33.3627840Z [startup] NamedPipe client connected.
+2025-09-01T09:12:53.5298368Z [shutdown] normal, uptime=00:42:20.1649865
+2025-09-01T09:15:19.3345452Z [startup] PID=14148, BaseDir=C:\Users\vania\Desktop\ai agent\TestAqualitySelenium\bin\Debug\net9.0\
+2025-09-01T09:15:19.3366431Z [startup] debug=off logFile=C:\Users\vania\Desktop\ai agent\TestAqualitySelenium\bin\Debug\net9.0\logs\mcp_server_20250901_091519.log
+2025-09-01T09:15:19.3481888Z [tools] session.start, session.close, page.goto, page.waitFor, element.click, element.type, element.text, page.screenshot, page.html
+2025-09-01T09:15:19.3490487Z [startup] NamedPipe transport on \\.\pipe\mcp_aquality — waiting client...
+2025-09-01T09:15:19.9277997Z [startup] NamedPipe client connected.
+2025-09-01T09:19:45.4746900Z [shutdown] normal, uptime=00:04:25.5450517
+2025-09-01T10:48:07.2800988Z [startup] PID=27684, BaseDir=C:\Users\vania\Desktop\ai agent\TestAqualitySelenium\bin\Debug\net9.0\
+2025-09-01T10:48:07.2826133Z [startup] debug=off logFile=C:\Users\vania\Desktop\ai agent\TestAqualitySelenium\bin\Debug\net9.0\logs\mcp_server_20250901_104807.log
+2025-09-01T10:48:07.2965432Z [tools] session.start, session.close, page.goto, page.waitFor, element.click, element.type, element.text, page.screenshot, page.html, dom.outline
+2025-09-01T10:48:07.2976771Z [startup] NamedPipe transport on \\.\pipe\mcp_aquality — waiting client...
+2025-09-01T10:48:07.3735072Z [startup] NamedPipe client connected.
+2025-09-01T11:07:04.8125169Z [startup] PID=29420, BaseDir=C:\Users\vania\Desktop\ai agent\TestAqualitySelenium\bin\Debug\net9.0\
+2025-09-01T11:07:04.8144670Z [startup] debug=off logFile=C:\Users\vania\Desktop\ai agent\TestAqualitySelenium\bin\Debug\net9.0\logs\mcp_server_20250901_110704.log
+2025-09-01T11:07:04.8268752Z [tools] session.start, session.close, page.goto, page.waitFor, element.click, element.type, element.text, page.screenshot, page.html, dom.outline
+2025-09-01T11:07:04.8275305Z [startup] NamedPipe transport on \\.\pipe\mcp_aquality — waiting client...
+2025-09-01T11:07:04.9592115Z [startup] NamedPipe client connected.
+2025-09-01T11:52:36.4289821Z [startup] PID=29760, BaseDir=C:\Users\vania\Desktop\mcp-test\TestAqualitySelenium\bin\Debug\net9.0\
+2025-09-01T11:52:36.4329852Z [startup] debug=off logFile=C:\Users\vania\Desktop\mcp-test\TestAqualitySelenium\bin\Debug\net9.0\logs\mcp_server_20250901_115236.log
+2025-09-01T11:52:40.1303701Z [tools] page.goto, page.waitFor, element.click, element.type, element.text, page.screenshot, page.html, dom.outline
+2025-09-01T11:52:40.1319758Z [startup] NamedPipe transport on \\.\pipe\mcp_aquality — waiting client...
+2025-09-01T11:52:40.1368377Z [startup] NamedPipe client connected.
+2025-09-01T11:54:47.9449639Z [shutdown] normal, uptime=00:02:07.8058177
+2025-09-01T12:31:57.9141429Z [startup] PID=24856, BaseDir=C:\Users\vania\Desktop\mcp-test\TestAqualitySelenium\bin\Debug\net9.0\
+2025-09-01T12:31:57.9179053Z [startup] debug=off logFile=C:\Users\vania\Desktop\mcp-test\TestAqualitySelenium\bin\Debug\net9.0\logs\mcp_server_20250901_123157.log
+2025-09-01T12:32:01.2307458Z [tools] page.goto, page.waitFor, element.click, element.type, element.text, page.screenshot, page.html, dom.outline
+2025-09-01T12:32:01.2322201Z [startup] NamedPipe transport on \\.\pipe\mcp_aquality — waiting client...
+2025-09-01T12:32:01.2439646Z [startup] NamedPipe client connected.
+2025-09-01T12:34:03.5045766Z [shutdown] normal, uptime=00:02:02.2588415
+2025-09-01T12:41:25.9013606Z [startup] PID=16912, BaseDir=C:\Users\vania\Desktop\mcp-test\TestAqualitySelenium\bin\Debug\net9.0\
+2025-09-01T12:41:25.9050604Z [startup] debug=off logFile=C:\Users\vania\Desktop\mcp-test\TestAqualitySelenium\bin\Debug\net9.0\logs\mcp_server_20250901_124125.log
+2025-09-01T12:41:29.3210635Z [tools] page.goto, page.waitFor, element.click, element.type, element.text, page.screenshot, page.html, dom.outline
+2025-09-01T12:41:29.3234919Z [startup] NamedPipe transport on \\.\pipe\mcp_aquality — waiting client...
+2025-09-01T12:55:00.3036582Z [startup] PID=15332, BaseDir=C:\Users\vania\Desktop\mcp-test\TestAqualitySelenium\bin\Debug\net9.0\
+2025-09-01T12:55:00.3058544Z [startup] debug=off logFile=C:\Users\vania\Desktop\mcp-test\TestAqualitySelenium\bin\Debug\net9.0\logs\mcp_server_20250901_125500.log
+2025-09-01T12:55:03.1742911Z [tools] page.goto, page.waitFor, element.click, element.type, element.text, page.screenshot, page.html, dom.outline
+2025-09-01T12:55:03.1752124Z [startup] NamedPipe transport on \\.\pipe\mcp_aquality — waiting client...
+2025-09-01T12:55:03.1858566Z [startup] NamedPipe client connected.
+2025-09-01T13:13:39.8688142Z [startup] PID=8688, BaseDir=C:\Users\vania\Desktop\mcp-test\TestAqualitySelenium\bin\Debug\net9.0\
+2025-09-01T13:13:39.8716617Z [startup] debug=off logFile=C:\Users\vania\Desktop\mcp-test\TestAqualitySelenium\bin\Debug\net9.0\logs\mcp_server_20250901_131339.log
+2025-09-01T13:14:49.0007722Z [startup] PID=16684, BaseDir=C:\Users\vania\Desktop\mcp-test\TestAqualitySelenium\bin\Debug\net9.0\
+2025-09-01T13:14:49.0025734Z [startup] debug=off logFile=C:\Users\vania\Desktop\mcp-test\TestAqualitySelenium\bin\Debug\net9.0\logs\mcp_server_20250901_131448.log
+2025-09-01T13:16:04.2930696Z [startup] PID=5544, BaseDir=C:\Users\vania\Desktop\mcp-test\TestAqualitySelenium\bin\Debug\net9.0\
+2025-09-01T13:16:04.2947697Z [startup] debug=off logFile=C:\Users\vania\Desktop\mcp-test\TestAqualitySelenium\bin\Debug\net9.0\logs\mcp_server_20250901_131604.log
+2025-09-01T13:16:23.8436931Z [startup] PID=28296, BaseDir=C:\Users\vania\Desktop\mcp-test\TestAqualitySelenium\bin\Debug\net9.0\
+2025-09-01T13:16:23.8454224Z [startup] debug=off logFile=C:\Users\vania\Desktop\mcp-test\TestAqualitySelenium\bin\Debug\net9.0\logs\mcp_server_20250901_131623.log
+2025-09-01T13:16:25.8634978Z [tools] page.goto, page.waitFor, element.click, element.type, element.text, page.screenshot, page.html, dom.outline
+2025-09-01T13:16:25.8645151Z [startup] NamedPipe transport on \\.\pipe\mcp_aquality — waiting client...
+2025-09-01T13:16:25.8695795Z [startup] NamedPipe client connected.
+2025-09-01T13:19:28.1921786Z [shutdown] normal, uptime=00:03:02.3203923
+2025-09-01T13:22:49.8313670Z [startup] PID=16552, BaseDir=C:\Users\vania\Desktop\mcp-test\TestAqualitySelenium\bin\Debug\net9.0\
+2025-09-01T13:22:49.8330884Z [startup] debug=off logFile=C:\Users\vania\Desktop\mcp-test\TestAqualitySelenium\bin\Debug\net9.0\logs\mcp_server_20250901_132249.log
+2025-09-01T13:22:52.8304158Z [tools] page.goto, page.waitFor, element.click, element.type, element.text, page.screenshot, page.html, dom.outline
+2025-09-01T13:22:52.8315509Z [startup] NamedPipe transport on \\.\pipe\mcp_aquality — waiting client...
+2025-09-01T13:22:52.8408159Z [startup] NamedPipe client connected.
+2025-09-01T13:23:13.1338136Z [shutdown] normal, uptime=00:00:20.2909985
+2025-09-01T13:23:32.6808882Z [startup] PID=27168, BaseDir=C:\Users\vania\Desktop\mcp-test\TestAqualitySelenium\bin\Debug\net9.0\
+2025-09-01T13:23:32.6845788Z [startup] debug=off logFile=C:\Users\vania\Desktop\mcp-test\TestAqualitySelenium\bin\Debug\net9.0\logs\mcp_server_20250901_132332.log
+2025-09-01T13:23:34.6559845Z [tools] page.goto, page.waitFor, element.click, element.type, element.text, page.screenshot, page.html, dom.outline
+2025-09-01T13:23:34.6570233Z [startup] NamedPipe transport on \\.\pipe\mcp_aquality — waiting client...
+2025-09-01T13:23:34.6674296Z [startup] NamedPipe client connected.
+2025-09-01T13:23:40.5608830Z [shutdown] normal, uptime=00:00:05.8915708
+2025-09-01T13:28:45.7619438Z [startup] PID=25548, BaseDir=C:\Users\vania\Desktop\mcp-test\TestAqualitySelenium\bin\Debug\net9.0\
+2025-09-01T13:28:45.7645234Z [startup] debug=off logFile=C:\Users\vania\Desktop\mcp-test\TestAqualitySelenium\bin\Debug\net9.0\logs\mcp_server_20250901_132845.log
+2025-09-01T13:28:47.9673335Z [tools] page.goto, page.waitFor, element.click, element.type, element.text, page.screenshot, page.html, dom.outline
+2025-09-01T13:28:47.9682514Z [startup] NamedPipe transport on \\.\pipe\mcp_aquality — waiting client...
+2025-09-01T13:28:47.9821266Z [startup] NamedPipe client connected.
+2025-09-01T13:31:47.4013303Z [shutdown] normal, uptime=00:02:59.4165486
+2025-09-01T13:33:52.2175629Z [startup] PID=19492, BaseDir=C:\Users\vania\Desktop\mcp-test\TestAqualitySelenium\bin\Debug\net9.0\
+2025-09-01T13:33:52.2203086Z [startup] debug=off logFile=C:\Users\vania\Desktop\mcp-test\TestAqualitySelenium\bin\Debug\net9.0\logs\mcp_server_20250901_133352.log
+2025-09-01T13:33:54.3083911Z [tools] page.goto, page.waitFor, element.click, element.type, element.text, page.screenshot, page.html, dom.outline
+2025-09-01T13:33:54.3094719Z [startup] NamedPipe transport on \\.\pipe\mcp_aquality — waiting client...
+2025-09-01T13:33:54.3266991Z [startup] NamedPipe client connected.
+2025-09-01T13:34:32.0206421Z [shutdown] normal, uptime=00:00:37.6917601
+2025-09-01T13:38:20.3601646Z [startup] PID=27576, BaseDir=C:\Users\vania\Desktop\mcp-test\TestAqualitySelenium\bin\Debug\net9.0\
+2025-09-01T13:38:20.3618359Z [startup] debug=off logFile=C:\Users\vania\Desktop\mcp-test\TestAqualitySelenium\bin\Debug\net9.0\logs\mcp_server_20250901_133820.log
+2025-09-01T13:38:23.0636471Z [tools] page.goto, page.waitFor, element.click, element.type, element.text, page.screenshot, page.html, dom.outline
+2025-09-01T13:38:23.0645111Z [startup] NamedPipe transport on \\.\pipe\mcp_aquality — waiting client...
+2025-09-01T13:38:23.0685535Z [startup] NamedPipe client connected.
+2025-09-01T13:39:27.9744450Z [shutdown] normal, uptime=00:01:04.9040643
+2025-09-01T13:41:07.5726901Z [startup] PID=24952, BaseDir=C:\Users\vania\Desktop\mcp-test\TestAqualitySelenium\bin\Debug\net9.0\
+2025-09-01T13:41:07.5747616Z [startup] debug=off logFile=C:\Users\vania\Desktop\mcp-test\TestAqualitySelenium\bin\Debug\net9.0\logs\mcp_server_20250901_134107.log
+2025-09-01T13:41:09.5133725Z [tools] page.goto, page.waitFor, element.click, element.type, element.text, page.screenshot, page.html, dom.outline
+2025-09-01T13:41:09.5147729Z [startup] NamedPipe transport on \\.\pipe\mcp_aquality — waiting client...
+2025-09-01T13:41:09.5275992Z [startup] NamedPipe client connected.
+2025-09-01T13:43:13.1004643Z [shutdown] normal, uptime=00:02:03.5710939
+2025-09-01T13:46:04.6738293Z [startup] PID=23268, BaseDir=C:\Users\vania\Desktop\mcp-test\TestAqualitySelenium\bin\Debug\net9.0\
+2025-09-01T13:46:04.6757538Z [startup] debug=off logFile=C:\Users\vania\Desktop\mcp-test\TestAqualitySelenium\bin\Debug\net9.0\logs\mcp_server_20250901_134604.log
+2025-09-01T13:46:06.4599333Z [browser] Using singleton browser session
+2025-09-01T13:46:06.4747641Z [tools] page.goto, page.waitFor, element.click, element.type, element.text, page.screenshot, page.html, dom.outline
+2025-09-01T13:46:06.4759233Z [startup] NamedPipe transport on \\.\pipe\mcp_aquality — waiting client...
+2025-09-01T13:46:06.4875445Z [startup] NamedPipe client connected.

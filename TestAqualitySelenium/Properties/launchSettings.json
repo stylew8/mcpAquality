@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "TestAqualitySelenium": {
+      "commandName": "Project",
+      "environmentVariables": {
+        "MCP_PIPE": "mcp_aquality"
+      }
+    }
+  }
+}

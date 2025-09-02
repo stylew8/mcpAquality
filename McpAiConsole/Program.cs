@@ -1,4 +1,10 @@
 ﻿using McpAiConsole.Infra;
+using System;
+using System.Net.Http;
+using System.Net.Http.Headers;
+using System.Text;
+using System.Threading.Tasks;
+using McpAiConsole.Config;
 using McpAiConsole.Services;
 
 namespace McpAiConsole;
@@ -11,23 +17,33 @@ public class Program
         var baseUrl = Environment.GetEnvironmentVariable("OPENAI_BASE") ?? "http://localhost:1234/v1";
         var apiKey = Environment.GetEnvironmentVariable("OPENAI_API_KEY") ?? "lm-studio";
         var model = Environment.GetEnvironmentVariable("OPENAI_MODEL") ?? "gpt-oss-20b";
-        var debug = (Environment.GetEnvironmentVariable("APP_DEBUG") ?? "0").Equals("1", StringComparison.OrdinalIgnoreCase);
+        var debug = (Environment.GetEnvironmentVariable("APP_DEBUG") ?? "0")
+                        .Equals("1", StringComparison.OrdinalIgnoreCase);
+
+        Console.OutputEncoding = Encoding.UTF8;
 
         Console.WriteLine("════════════════════════════════════════════════════");
         Console.WriteLine("  Запуск браузерного ассистента...");
         Console.WriteLine("════════════════════════════════════════════════════");
-
         Console.WriteLine($"⚙️  Подключение к MCP серверу: {pipeName}");
         Console.WriteLine("   Убедитесь, что MCP сервер запущен!");
         Console.WriteLine();
 
-        var llm = new DirectLlmClient(baseUrl, apiKey, model, debug);
-        await using var mcp = new McpRpcClient(pipeName, debug);
+        var http = new HttpClient
+        {
+            BaseAddress = new Uri(baseUrl.EndsWith("/") ? baseUrl : baseUrl + "/"),
+            Timeout = TimeSpan.FromMinutes(2)
+        };
+        if (!string.IsNullOrWhiteSpace(apiKey))
+        {
+            http.DefaultRequestHeaders.Authorization = new AuthenticationHeaderValue("Bearer", apiKey);
+        }
 
+        await using var rpc = new McpRpcClient(pipeName, debug);
         try
         {
-            await mcp.ConnectAsync();
-            Console.WriteLine($"✓ Успешно подключено к MCP серверу");
+            await rpc.ConnectAsync();
+            Console.WriteLine("✓ Успешно подключено к MCP серверу");
         }
         catch (TimeoutException)
         {
@@ -38,7 +54,16 @@ public class Program
             return;
         }
 
-        var executor = new CommandExecutor(llm, mcp, debug);
+        var mcp = new McpClientAdapter(rpc);
+
+        var opt = new AutomationOptions();
+        var planner = new PlannerService(http, model, debug);
+        var dom = new DomSnapshotService(mcp, opt);
+        var resolver = new SelectorResolver();
+        var click = new ClickService(mcp, opt);
+        var overlay = new OverlayService(resolver, click, opt);
+
+        var executor = new SmartAiExecutor(opt, mcp, planner, dom, resolver, click, overlay);
 
         Console.WriteLine();
         Console.WriteLine("════════════════════════════════════════════════════");
@@ -59,21 +84,21 @@ public class Program
             var command = Console.ReadLine();
             if (string.IsNullOrWhiteSpace(command)) continue;
 
-            if (!mcp.IsConnected)
+            if (!rpc.IsConnected)
             {
                 Console.ForegroundColor = ConsoleColor.Yellow;
-                Console.WriteLine("⚠️  Соединение потеряно, переподключаюсь...");
+                Console.WriteLine("⚠️  Соединение с MCP потеряно, переподключаюсь...");
                 Console.ResetColor();
 
                 try
                 {
-                    await mcp.ConnectAsync();
-                    Console.WriteLine("✓ Переподключено");
+                    await rpc.ConnectAsync();
+                    Console.WriteLine("✓ Переподключено к MCP");
                 }
-                catch
+                catch (Exception ex)
                 {
                     Console.ForegroundColor = ConsoleColor.Red;
-                    Console.WriteLine("❌ Не удалось переподключиться. Проверьте MCP сервер.");
+                    Console.WriteLine($"❌ Не удалось переподключиться к MCP: {ex.Message}");
                     Console.ResetColor();
                     continue;
                 }
@@ -81,7 +106,7 @@ public class Program
 
             try
             {
-                await executor.ExecuteUserCommandAsync(command);
+                await executor.ExecuteUserRequestAsync(command);
             }
             catch (Exception ex)
             {
@@ -92,7 +117,7 @@ public class Program
                 if (debug)
                 {
                     Console.ForegroundColor = ConsoleColor.DarkGray;
-                    Console.WriteLine($"Stack: {ex.StackTrace}");
+                    Console.WriteLine(ex.StackTrace);
                     Console.ResetColor();
                 }
             }

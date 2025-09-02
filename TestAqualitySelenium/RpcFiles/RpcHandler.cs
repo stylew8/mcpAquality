@@ -25,10 +25,35 @@ public sealed class RpcHandler
             return new { ok = true };
         },
 
-        ["element.click"] = async args => {
-            var selector = args?.GetProperty("selector").GetString() ?? throw new ArgumentException("selector required");
-            await _browser.ClickAsync(selector);
-            return new { ok = true };
+        ["element.click"] = async args =>
+        {
+            var selector = args?.TryGetProperty("selector", out var s) == true ? s.GetString() : null;
+            var xpath = args?.TryGetProperty("xpath", out var x) == true ? x.GetString() : null;
+            var elementTxt = args?.TryGetProperty("element_text", out var t) == true ? t.GetString() : null;
+            var preferJs = args?.TryGetProperty("preferJs", out var pj) == true && pj.GetBoolean();
+
+            if (!string.IsNullOrWhiteSpace(selector))
+            {
+                var ok = await _browser.ClickByCssAsync(selector!, timeoutMs: 8000, preferJs: preferJs);
+                if (ok) return new { ok = true };
+                _logger.Log($"CSS click failed or ambiguous: {selector}");
+            }
+
+            if (!string.IsNullOrWhiteSpace(xpath))
+            {
+                var ok = await _browser.ClickByXPathAsync(xpath!, timeoutMs: 8000, preferJs: preferJs);
+                if (ok) return new { ok = true };
+                _logger.Log($"XPath click failed: {xpath}");
+            }
+
+            if (!string.IsNullOrWhiteSpace(elementTxt))
+            {
+                var ok = await _browser.ClickByTextAsync(elementTxt!, timeoutMs: 8000, preferJs: preferJs);
+                if (ok) return new { ok = true };
+                _logger.Log($"Text click failed: {elementTxt}");
+            }
+
+            throw new InvalidOperationException("element.click: no usable selector/xpath/text or all strategies failed");
         },
 
         ["element.type"] = async args => {
@@ -55,9 +80,12 @@ public sealed class RpcHandler
             return new { html };
         },
 
-        ["dom.outline"] = async args => {
-            var maxItems = args?.TryGetProperty("maxItems", out var m) == true ? m.GetInt32() : 200;
-            return await _browser.GetDomOutlineAsync(maxItems);
+        ["dom.outline"] = async args =>
+        {
+            var maxItems = args?.TryGetProperty("maxItems", out var m) == true ? m.GetInt32() : 600;
+            var includeHidden = args?.TryGetProperty("includeHidden", out var ih) == true && ih.GetBoolean();
+            var outline = await _browser.GetDomOutlineAsync(maxItems);
+            return outline;
         },
 
         ["page.waitFor"] = async args => {

@@ -4,17 +4,17 @@
     "implicit": 0,
     "pageLoad": 60,
     "script": 30,
-    "condition": 5
+    "condition": 15
   },
   "retry": {
-    "interval": 0.5,
-    "timeout": 3
+    "number": 0,
+    "pollingInterval": 300
   },
   "screenshot": {
     "save": false
   },
   "elementState": {
-    "timeout": 5
+    "timeout": 15
   },
   "window": {
     "maximize": true
@@ -28,7 +28,7 @@
     "downloadDir": ""
   },
   "chrome": {
-    "headless": true,
+    "headless": false,
     "arguments": [
       "--disable-gpu",
       "--no-sandbox",

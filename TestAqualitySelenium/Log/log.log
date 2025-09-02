@@ -182,3 +182,1975 @@ Performance: All
 2025-09-01 18:10:35 INFO - Browser 'Chrome' ready...
 2025-09-01 18:10:47 INFO - Navigate to URL - 'https://youtube.com'
 2025-09-01 18:10:50 INFO - Waiting for page to load
+2025-09-01 22:11:32 DEBUG - Get settings from: settings.json
+2025-09-01 22:11:33 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-01 22:11:33 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-01 22:11:33 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-01 22:11:33 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-01 22:11:35 INFO - Browser 'Chrome' ready...
+2025-09-01 22:12:10 INFO - Navigate to URL - 'https://youtube.com'
+2025-09-01 22:12:13 INFO - Waiting for page to load
+2025-09-01 22:15:10 DEBUG - Get settings from: settings.json
+2025-09-01 22:15:11 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-01 22:15:11 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-01 22:15:11 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-01 22:15:11 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-01 22:15:12 INFO - Browser 'Chrome' ready...
+2025-09-01 22:16:01 INFO - Navigate to URL - 'https://youtube.com'
+2025-09-01 22:16:04 INFO - Waiting for page to load
+2025-09-01 22:19:09 DEBUG - Get settings from: settings.json
+2025-09-01 22:19:09 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-01 22:19:09 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-01 22:19:09 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-01 22:19:09 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-01 22:19:10 INFO - Browser 'Chrome' ready...
+2025-09-01 22:19:38 INFO - Navigate to URL - 'https://youtube.com'
+2025-09-01 22:19:40 INFO - Waiting for page to load
+2025-09-01 22:20:18 DEBUG - Get settings from: settings.json
+2025-09-01 22:20:18 INFO - Button 'Element to click' :: Waiting for element to be clickable
+2025-09-01 22:20:18 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-01 22:20:18 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-01 22:20:18 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-01 22:20:18 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-01 22:20:19 INFO - Browser 'Chrome' ready...
+2025-09-01 22:20:33 INFO - Button 'Element to click' :: Element has not become clickable after timeout
+2025-09-01 22:23:38 DEBUG - Get settings from: settings.json
+2025-09-01 22:23:38 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-01 22:23:38 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-01 22:23:38 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-01 22:23:38 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-01 22:23:39 INFO - Browser 'Chrome' ready...
+2025-09-01 22:23:57 INFO - Navigate to URL - 'https://youtube.com'
+2025-09-01 22:24:00 INFO - Waiting for page to load
+2025-09-01 22:27:09 DEBUG - Get settings from: settings.json
+2025-09-01 22:27:10 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-01 22:27:10 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-01 22:27:10 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-01 22:27:10 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-01 22:27:11 INFO - Browser 'Chrome' ready...
+2025-09-01 22:27:26 INFO - Navigate to URL - 'https://youtube.com'
+2025-09-01 22:27:29 INFO - Waiting for page to load
+2025-09-01 22:28:42 DEBUG - Get settings from: settings.json
+2025-09-01 22:28:42 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-01 22:28:42 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-01 22:28:42 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-01 22:28:42 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-01 22:28:43 INFO - Browser 'Chrome' ready...
+2025-09-01 22:28:58 INFO - Navigate to URL - 'https://youtube.com'
+2025-09-01 22:29:01 INFO - Waiting for page to load
+2025-09-01 22:29:41 DEBUG - Get settings from: settings.json
+2025-09-01 22:29:41 INFO - Button 'Element to click' :: Waiting for element to be clickable
+2025-09-01 22:29:41 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-01 22:29:41 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-01 22:29:41 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-01 22:29:41 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-01 22:29:42 INFO - Browser 'Chrome' ready...
+2025-09-01 22:30:04 INFO - Button 'Element to click' :: Element has not become clickable after timeout
+2025-09-01 22:30:04 INFO - Closing browser
+2025-09-01 22:32:58 DEBUG - Get settings from: settings.json
+2025-09-01 22:32:58 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-01 22:32:58 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-01 22:32:58 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-01 22:32:58 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-01 22:32:59 INFO - Browser 'Chrome' ready...
+2025-09-01 22:34:20 INFO - Navigate to URL - 'https://youtube.com'
+2025-09-01 22:34:23 INFO - Waiting for page to load
+2025-09-01 22:35:00 DEBUG - Get settings from: settings.json
+2025-09-01 22:35:00 INFO - Button 'Element to click' :: Waiting for element to be clickable
+2025-09-01 22:35:00 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-01 22:35:00 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-01 22:35:00 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-01 22:35:00 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-01 22:35:01 INFO - Browser 'Chrome' ready...
+2025-09-01 22:35:31 INFO - Button 'Element to click' :: Element has not become clickable after timeout
+2025-09-01 22:56:10 DEBUG - Get settings from: settings.json
+2025-09-01 22:56:10 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-01 22:56:10 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-01 22:56:10 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-01 22:56:10 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-01 22:56:12 INFO - Browser 'Chrome' ready...
+2025-09-01 23:03:00 DEBUG - Get settings from: settings.json
+2025-09-01 23:03:00 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-01 23:03:00 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-01 23:03:00 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-01 23:03:00 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-01 23:03:02 INFO - Browser 'Chrome' ready...
+2025-09-02 12:51:17 DEBUG - Get settings from: settings.json
+2025-09-02 12:51:18 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 12:51:18 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 12:51:18 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 12:51:18 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 12:51:20 INFO - Browser 'Chrome' ready...
+2025-09-02 13:08:30 DEBUG - Get settings from: settings.json
+2025-09-02 13:08:30 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 13:08:30 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 13:08:30 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 13:08:30 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 13:08:31 INFO - Browser 'Chrome' ready...
+2025-09-02 13:12:27 DEBUG - Get settings from: settings.json
+2025-09-02 13:12:27 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 13:12:27 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 13:12:27 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 13:12:27 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 13:12:29 INFO - Browser 'Chrome' ready...
+2025-09-02 13:14:40 DEBUG - Get settings from: settings.json
+2025-09-02 13:14:41 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 13:14:41 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 13:14:41 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 13:14:41 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 13:14:42 INFO - Browser 'Chrome' ready...
+2025-09-02 13:19:58 DEBUG - Get settings from: settings.json
+2025-09-02 13:19:58 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 13:19:58 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 13:19:58 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 13:19:58 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 13:19:59 INFO - Browser 'Chrome' ready...
+2025-09-02 13:21:42 DEBUG - Get settings from: settings.json
+2025-09-02 13:21:43 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 13:21:43 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 13:21:43 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 13:21:43 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 13:21:44 INFO - Browser 'Chrome' ready...
+2025-09-02 13:21:58 INFO - Navigate to URL - 'https://www.youtube.com'
+2025-09-02 13:22:01 INFO - Waiting for page to load
+2025-09-02 13:22:53 DEBUG - Get settings from: settings.json
+2025-09-02 13:22:53 INFO - Button 'Element to click' :: Waiting for element to be clickable
+2025-09-02 13:22:53 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 13:22:53 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 13:22:53 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 13:22:53 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 13:22:55 INFO - Browser 'Chrome' ready...
+2025-09-02 13:22:55 INFO - Button 'Element to click' :: Element has not become clickable after timeout
+2025-09-02 13:22:59 DEBUG - Get settings from: settings.json
+2025-09-02 13:22:59 INFO - Button 'Element to click' :: Waiting for element to be clickable
+2025-09-02 13:22:59 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 13:22:59 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 13:22:59 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 13:22:59 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 13:23:00 INFO - Browser 'Chrome' ready...
+2025-09-02 13:23:00 INFO - Button 'Element to click' :: Element has not become clickable after timeout
+2025-09-02 13:23:05 DEBUG - Get settings from: settings.json
+2025-09-02 13:23:05 INFO - Button 'Element to click' :: Waiting for element to be clickable
+2025-09-02 13:23:05 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 13:23:05 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 13:23:05 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 13:23:05 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 13:23:06 INFO - Browser 'Chrome' ready...
+2025-09-02 13:23:15 INFO - Button 'Element to click' :: Element has not become clickable after timeout
+2025-09-02 13:34:02 DEBUG - Get settings from: settings.json
+2025-09-02 13:34:02 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 13:34:02 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 13:34:02 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 13:34:02 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 13:34:04 INFO - Browser 'Chrome' ready...
+2025-09-02 13:40:23 INFO - Navigate to URL - 'https://www.youtube.com'
+2025-09-02 13:40:26 INFO - Waiting for page to load
+2025-09-02 13:40:51 INFO - Navigate to URL - 'https://www.youtube.com'
+2025-09-02 13:40:53 INFO - Waiting for page to load
+2025-09-02 13:41:05 DEBUG - Get settings from: settings.json
+2025-09-02 13:41:05 INFO - Button 'Element to click' :: Waiting for element to be clickable
+2025-09-02 13:41:05 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 13:41:05 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 13:41:05 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 13:41:05 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 13:41:07 INFO - Browser 'Chrome' ready...
+2025-09-02 13:41:07 INFO - Button 'Element to click' :: Element has not become clickable after timeout
+2025-09-02 13:41:11 DEBUG - Get settings from: settings.json
+2025-09-02 13:41:11 INFO - Button 'Element to click' :: Waiting for element to be clickable
+2025-09-02 13:41:11 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 13:41:11 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 13:41:11 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 13:41:11 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 13:41:12 INFO - Browser 'Chrome' ready...
+2025-09-02 13:41:12 INFO - Button 'Element to click' :: Element has not become clickable after timeout
+2025-09-02 13:41:17 DEBUG - Get settings from: settings.json
+2025-09-02 13:41:17 INFO - Button 'Element to click' :: Waiting for element to be clickable
+2025-09-02 13:41:17 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 13:41:17 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 13:41:17 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 13:41:17 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 13:41:18 INFO - Browser 'Chrome' ready...
+2025-09-02 13:44:58 DEBUG - Get settings from: settings.json
+2025-09-02 13:44:59 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 13:44:59 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 13:44:59 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 13:44:59 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 13:45:00 INFO - Browser 'Chrome' ready...
+2025-09-02 13:46:07 INFO - Navigate to URL - 'https://www.youtube.com'
+2025-09-02 13:46:10 INFO - Waiting for page to load
+2025-09-02 13:46:23 INFO - Navigate to URL - 'https://www.youtube.com'
+2025-09-02 13:46:24 INFO - Waiting for page to load
+2025-09-02 13:49:14 DEBUG - Get settings from: settings.json
+2025-09-02 13:49:14 INFO - Button 'Element to click' :: Waiting for element to be clickable
+2025-09-02 13:49:14 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 13:49:14 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 13:49:14 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 13:49:14 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 13:49:15 INFO - Browser 'Chrome' ready...
+2025-09-02 13:49:45 INFO - Button 'Element to click' :: Element has not become clickable after timeout
+2025-09-02 13:50:14 DEBUG - Get settings from: settings.json
+2025-09-02 13:50:14 INFO - Button 'Element to click' :: Waiting for element to be clickable
+2025-09-02 13:50:14 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 13:50:14 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 13:50:14 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 13:50:14 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 13:50:15 INFO - Browser 'Chrome' ready...
+2025-09-02 13:50:22 INFO - Button 'Element to click' :: Element has not become clickable after timeout
+2025-09-02 13:50:32 DEBUG - Get settings from: settings.json
+2025-09-02 13:50:32 INFO - Button 'Element to click' :: Waiting for element to be clickable
+2025-09-02 13:50:32 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 13:50:32 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 13:50:32 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 13:50:32 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 13:50:34 INFO - Browser 'Chrome' ready...
+2025-09-02 13:50:49 INFO - Button 'Element to click' :: Element has not become clickable after timeout
+2025-09-02 13:57:38 DEBUG - Get settings from: settings.json
+2025-09-02 13:57:38 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 13:57:38 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 13:57:38 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 13:57:38 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 13:57:40 INFO - Browser 'Chrome' ready...
+2025-09-02 13:57:51 INFO - Navigate to URL - 'https://www.youtube.com'
+2025-09-02 13:57:54 INFO - Waiting for page to load
+2025-09-02 13:58:03 INFO - Navigate to URL - 'https://www.youtube.com'
+2025-09-02 13:58:04 INFO - Waiting for page to load
+2025-09-02 13:58:13 INFO - Navigate to URL - 'https://www.youtube.com'
+2025-09-02 13:58:15 INFO - Waiting for page to load
+2025-09-02 13:58:23 INFO - Navigate to URL - 'https://www.youtube.com'
+2025-09-02 13:58:24 INFO - Waiting for page to load
+2025-09-02 13:58:33 INFO - Navigate to URL - 'https://www.youtube.com'
+2025-09-02 13:58:33 INFO - Waiting for page to load
+2025-09-02 13:58:41 INFO - Navigate to URL - 'https://www.youtube.com'
+2025-09-02 13:58:41 INFO - Waiting for page to load
+2025-09-02 14:00:28 INFO - Navigate to URL - 'https://www.google.com'
+2025-09-02 14:00:29 INFO - Waiting for page to load
+2025-09-02 14:00:40 INFO - Navigate to URL - 'https://www.google.com'
+2025-09-02 14:00:40 INFO - Waiting for page to load
+2025-09-02 14:00:46 INFO - Navigate to URL - 'https://www.google.com'
+2025-09-02 14:00:47 INFO - Waiting for page to load
+2025-09-02 14:00:53 INFO - Navigate to URL - 'https://www.google.com'
+2025-09-02 14:00:53 INFO - Waiting for page to load
+2025-09-02 14:00:59 INFO - Navigate to URL - 'https://www.google.com'
+2025-09-02 14:00:59 INFO - Waiting for page to load
+2025-09-02 14:01:06 INFO - Navigate to URL - 'https://www..'
+2025-09-02 14:01:10 INFO - Navigate to URL - 'https://www-...'
+2025-09-02 14:01:15 INFO - Navigate to URL - 'https://www.google.com'
+2025-09-02 14:01:15 INFO - Waiting for page to load
+2025-09-02 14:02:10 DEBUG - Get settings from: settings.json
+2025-09-02 14:02:10 INFO - Button 'Element to click' :: Waiting for element to be clickable
+2025-09-02 14:02:10 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 14:02:10 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 14:02:10 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 14:02:10 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 14:02:11 INFO - Browser 'Chrome' ready...
+2025-09-02 14:02:19 INFO - Button 'Element to click' :: Element has not become clickable after timeout
+2025-09-02 14:02:28 DEBUG - Get settings from: settings.json
+2025-09-02 14:02:28 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 14:02:28 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 14:02:28 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 14:02:28 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 14:02:29 INFO - Browser 'Chrome' ready...
+2025-09-02 14:02:46 INFO - Navigate to URL - 'https://izimova.acacademy?'
+2025-09-02 14:02:50 INFO - Navigate to URL - 'https://izimova.aclearn?'
+2025-09-02 14:02:55 INFO - Navigate to URL - 'https://izimova.aca...'
+2025-09-02 14:03:02 INFO - Navigate to URL - 'https://www.google.com'
+2025-09-02 14:03:03 INFO - Waiting for page to load
+2025-09-02 14:03:09 INFO - Navigate to URL - 'https://izimova.acacademy?'
+2025-09-02 14:03:43 DEBUG - Get settings from: settings.json
+2025-09-02 14:03:43 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 14:03:43 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 14:03:43 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 14:03:43 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 14:03:45 INFO - Browser 'Chrome' ready...
+2025-09-02 14:04:02 INFO - Navigate to URL - 'https://izimova.academus'
+2025-09-02 14:04:06 INFO - Navigate to URL - 'https://izimova.academy/??'
+2025-09-02 14:04:07 INFO - Waiting for page to load
+2025-09-02 14:04:38 INFO - Navigate to URL - 'https://izimova.academy/ru'
+2025-09-02 14:04:38 INFO - Waiting for page to load
+2025-09-02 14:04:45 INFO - Navigate to URL - 'https://izimova.academy/'
+2025-09-02 14:04:46 INFO - Waiting for page to load
+2025-09-02 14:04:52 INFO - Navigate to URL - 'https://izimova.academy/ru'
+2025-09-02 14:04:52 INFO - Waiting for page to load
+2025-09-02 14:04:59 INFO - Navigate to URL - 'https://izimova.academy/ru'
+2025-09-02 14:04:59 INFO - Waiting for page to load
+2025-09-02 14:05:06 INFO - Navigate to URL - 'https://izimova.academy/ru'
+2025-09-02 14:05:06 INFO - Waiting for page to load
+2025-09-02 14:05:17 DEBUG - Get settings from: settings.json
+2025-09-02 14:05:17 INFO - Button 'Element to click' :: Waiting for element to be clickable
+2025-09-02 14:05:17 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 14:05:18 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 14:05:18 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 14:05:18 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 14:05:19 INFO - Browser 'Chrome' ready...
+2025-09-02 14:05:19 INFO - Button 'Element to click' :: Element has not become clickable after timeout
+2025-09-02 14:05:24 DEBUG - Get settings from: settings.json
+2025-09-02 14:05:24 INFO - Button 'Element to click' :: Waiting for element to be clickable
+2025-09-02 14:05:24 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 14:05:24 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 14:05:24 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 14:05:24 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 14:05:25 INFO - Browser 'Chrome' ready...
+2025-09-02 14:05:25 INFO - Button 'Element to click' :: Element has not become clickable after timeout
+2025-09-02 14:05:35 DEBUG - Get settings from: settings.json
+2025-09-02 14:05:35 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 14:05:35 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 14:05:35 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 14:05:35 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 14:05:37 INFO - Browser 'Chrome' ready...
+2025-09-02 14:05:54 INFO - Navigate to URL - 'https://izimova.academy/ru'
+2025-09-02 14:05:54 INFO - Waiting for page to load
+2025-09-02 14:22:52 DEBUG - Get settings from: settings.json
+2025-09-02 14:22:52 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 14:22:52 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 14:22:52 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 14:22:53 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 14:22:54 INFO - Browser 'Chrome' ready...
+2025-09-02 14:53:00 INFO - Navigate to URL - 'https://izim...'
+2025-09-02 14:53:04 INFO - Navigate to URL - 'https://izim‑...'
+2025-09-02 14:53:08 INFO - Navigate to URL - 'https://izimova.acwrite'
+2025-09-02 14:53:12 INFO - Navigate to URL - 'https://izimova.academy/'
+2025-09-02 14:53:13 INFO - Waiting for page to load
+2025-09-02 14:53:20 INFO - Navigate to URL - 'https://izimc...'
+2025-09-02 14:53:29 INFO - Navigate to URL - 'https://izim-?………………………………………………………………………...'
+2025-09-02 14:53:50 INFO - Navigate to URL - 'https://izimova.academy/ru'
+2025-09-02 14:53:50 INFO - Waiting for page to load
+2025-09-02 14:54:03 INFO - Navigate to URL - 'https://izimova.???'
+2025-09-02 14:56:26 DEBUG - Get settings from: settings.json
+2025-09-02 14:56:26 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 14:56:26 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 14:56:26 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 14:56:26 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 14:56:27 INFO - Browser 'Chrome' ready...
+2025-09-02 14:56:46 INFO - Navigate to URL - 'https://izimova.??'
+2025-09-02 14:57:08 INFO - Navigate to URL - 'https://izimova.aclearn?'
+2025-09-02 14:57:12 INFO - Navigate to URL - 'https://izimova..'
+2025-09-02 14:57:17 INFO - Navigate to URL - 'https://izimona...'
+2025-09-02 14:57:34 DEBUG - Get settings from: settings.json
+2025-09-02 14:57:34 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 14:57:34 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 14:57:35 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 14:57:35 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 14:57:36 INFO - Browser 'Chrome' ready...
+2025-09-02 14:58:04 INFO - Navigate to URL - 'https://izimova.academy/ru'
+2025-09-02 14:58:05 INFO - Waiting for page to load
+2025-09-02 14:58:11 INFO - Navigate to URL - 'https://izimova.academy/ru'
+2025-09-02 14:58:12 INFO - Waiting for page to load
+2025-09-02 14:58:19 INFO - Navigate to URL - 'https://izimova.academy'
+2025-09-02 14:58:19 INFO - Waiting for page to load
+2025-09-02 14:58:27 INFO - Navigate to URL - 'https://izim‑?'
+2025-09-02 14:58:52 INFO - Navigate to URL - 'https://izimova.academy/ru'
+2025-09-02 14:58:53 INFO - Waiting for page to load
+2025-09-02 14:59:09 INFO - Navigate to URL - 'https://i...'
+2025-09-02 15:01:58 DEBUG - Get settings from: settings.json
+2025-09-02 15:01:58 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 15:01:58 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 15:01:58 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 15:01:58 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 15:01:59 INFO - Browser 'Chrome' ready...
+2025-09-02 15:02:21 INFO - Navigate to URL - 'https://www.youtube.com'
+2025-09-02 15:02:24 INFO - Waiting for page to load
+2025-09-02 15:03:06 INFO - Navigate to URL - 'https://www/'
+2025-09-02 15:03:22 DEBUG - Cannot find localized message by key '$['Navigation error occurred: [timeout: Timed out receiving message from renderer: 15.000
+  (Session info: chrome=139.0.7258.155)], but successfully navigated to URL [https://www/]']'
+2025-09-02 15:03:22 FATAL - Navigation error occurred: [timeout: Timed out receiving message from renderer: 15.000
+  (Session info: chrome=139.0.7258.155)], but successfully navigated to URL [https://www/]
+2025-09-02 15:03:33 DEBUG - Get settings from: settings.json
+2025-09-02 15:03:33 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 15:03:33 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 15:03:34 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 15:03:34 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 15:03:35 INFO - Browser 'Chrome' ready...
+2025-09-02 15:03:51 INFO - Navigate to URL - 'https://www.youtube.com'
+2025-09-02 15:03:54 INFO - Waiting for page to load
+2025-09-02 15:04:58 DEBUG - Get settings from: settings.json
+2025-09-02 15:04:58 INFO - Label 'Wait element' :: Waiting for element to be displayed
+2025-09-02 15:04:58 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 15:04:58 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 15:04:58 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 15:04:58 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 15:04:59 INFO - Browser 'Chrome' ready...
+2025-09-02 15:05:04 DEBUG - No elements with locator 'By.CssSelector: button.yt-spec-button-shape-next.yt-spec-button-shape-next--filled' were found in Displayed state
+2025-09-02 15:05:04 INFO - Label 'Wait element' :: Element has not become displayed after timeout
+2025-09-02 15:05:04 DEBUG - Get settings from: settings.json
+2025-09-02 15:05:04 INFO - Button 'Element to click' :: Waiting for element to be clickable
+2025-09-02 15:05:05 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 15:05:05 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 15:05:05 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 15:05:05 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 15:05:06 INFO - Browser 'Chrome' ready...
+2025-09-02 15:05:23 INFO - Button 'Element to click' :: Element has not become clickable after timeout
+2025-09-02 15:05:23 INFO - Label 'Wait element' :: Waiting for element to be displayed
+2025-09-02 15:05:23 DEBUG - Get settings from: settings.json
+2025-09-02 15:05:23 INFO - Button 'Element to click' :: Waiting for element to be clickable
+2025-09-02 15:05:23 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 15:05:23 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 15:05:24 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 15:05:24 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 15:05:25 INFO - Browser 'Chrome' ready...
+2025-09-02 15:05:29 INFO - Button 'Element to click' :: Element has not become clickable after timeout
+2025-09-02 15:23:10 DEBUG - Get settings from: settings.json
+2025-09-02 15:23:10 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 15:23:10 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 15:23:10 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 15:23:10 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 15:23:12 INFO - Browser 'Chrome' ready...
+2025-09-02 15:25:44 INFO - Navigate to URL - 'https://www.youtube.com'
+2025-09-02 15:25:47 INFO - Waiting for page to load
+2025-09-02 15:26:54 DEBUG - Get settings from: settings.json
+2025-09-02 15:26:54 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 15:26:54 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 15:26:54 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 15:26:54 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 15:26:56 INFO - Browser 'Chrome' ready...
+2025-09-02 15:27:10 INFO - Navigate to URL - 'https://www.youtube.com'
+2025-09-02 15:27:12 INFO - Waiting for page to load
+2025-09-02 15:29:16 DEBUG - Get settings from: settings.json
+2025-09-02 15:29:16 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 15:29:16 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 15:29:16 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 15:29:16 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 15:29:17 INFO - Browser 'Chrome' ready...
+2025-09-02 15:29:47 INFO - Navigate to URL - 'https://www.youtube.com'
+2025-09-02 15:29:50 INFO - Waiting for page to load
+2025-09-02 15:30:13 INFO - Navigate to URL - 'https://www.youtube?'
+2025-09-02 15:31:56 DEBUG - Get settings from: settings.json
+2025-09-02 15:31:57 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 15:31:57 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 15:31:57 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 15:31:57 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 15:31:58 INFO - Browser 'Chrome' ready...
+2025-09-02 15:32:09 INFO - Navigate to URL - 'https://www.youtube.com'
+2025-09-02 15:32:12 INFO - Waiting for page to load
+2025-09-02 15:56:51 DEBUG - Get settings from: settings.json
+2025-09-02 15:56:52 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 15:56:52 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 15:56:52 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 15:56:52 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 15:56:53 INFO - Browser 'Chrome' ready...
+2025-09-02 16:01:33 INFO - Navigate to URL - 'https://www.youtube.com'
+2025-09-02 16:01:36 INFO - Waiting for page to load
+2025-09-02 16:02:45 DEBUG - Get settings from: settings.json
+2025-09-02 16:02:45 INFO - Label 'Wait element' :: Waiting for element to be displayed
+2025-09-02 16:02:45 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 16:02:45 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 16:02:45 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 16:02:45 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 16:02:47 INFO - Browser 'Chrome' ready...
+2025-09-02 16:02:52 DEBUG - No elements with locator 'By.CssSelector: button.yt-spec-button-shape-next.yt-spec-button-shape-next--filled' were found in Displayed state
+2025-09-02 16:02:52 INFO - Label 'Wait element' :: Element has not become displayed after timeout
+2025-09-02 16:02:52 INFO - Button 'Element to click' :: Waiting for element to be clickable
+2025-09-02 16:03:22 INFO - Button 'Element to click' :: Element has not become clickable after timeout
+2025-09-02 16:03:22 INFO - Label 'Wait element' :: Waiting for element to be displayed
+2025-09-02 16:03:26 DEBUG - No elements with locator 'By.CssSelector: button.yt-spec-button-shape-next.yt-spec-button-shape-next--filled' were found in Displayed state
+2025-09-02 16:03:26 INFO - Label 'Wait element' :: Element has not become displayed after timeout
+2025-09-02 16:03:26 DEBUG - Get settings from: settings.json
+2025-09-02 16:03:26 INFO - Button 'Element to click' :: Waiting for element to be clickable
+2025-09-02 16:03:26 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 16:03:26 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 16:03:27 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 16:03:27 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 16:03:28 INFO - Browser 'Chrome' ready...
+2025-09-02 16:03:58 INFO - Button 'Element to click' :: Element has not become clickable after timeout
+2025-09-02 16:04:49 DEBUG - Get settings from: settings.json
+2025-09-02 16:04:49 INFO - Label 'Wait element' :: Waiting for element to be displayed
+2025-09-02 16:04:49 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 16:04:49 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 16:04:49 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 16:04:49 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 16:04:50 INFO - Browser 'Chrome' ready...
+2025-09-02 16:04:58 DEBUG - No elements with locator 'By.CssSelector: a.yt-spec-button-shape-next.yt-spec-button-shape-next--outline' were found in Displayed state
+2025-09-02 16:04:58 INFO - Label 'Wait element' :: Element has not become displayed after timeout
+2025-09-02 16:04:58 INFO - Button 'Element to click' :: Waiting for element to be clickable
+2025-09-02 16:05:28 INFO - Button 'Element to click' :: Element has not become clickable after timeout
+2025-09-02 16:05:29 DEBUG - Get settings from: settings.json
+2025-09-02 16:05:29 INFO - Label 'Wait element' :: Waiting for element to be displayed
+2025-09-02 16:05:29 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 16:05:29 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 16:05:29 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 16:05:29 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 16:05:29 INFO - Browser 'Chrome' ready...
+2025-09-02 16:05:33 INFO - Button 'Element to click' :: Waiting for element to be clickable
+2025-09-02 16:05:33 INFO - Button 'Element to click' :: Element has not become clickable after timeout
+2025-09-02 16:06:51 INFO - Navigate to URL - 'https://izimova.academy/website'
+2025-09-02 16:06:52 INFO - Waiting for page to load
+2025-09-02 16:06:58 INFO - Navigate to URL - 'https://izimosa...'
+2025-09-02 16:07:23 INFO - Navigate to URL - 'https://www.google.com'
+2025-09-02 16:07:24 INFO - Waiting for page to load
+2025-09-02 16:07:29 INFO - Navigate to URL - 'https://www.google.com'
+2025-09-02 16:07:30 INFO - Waiting for page to load
+2025-09-02 16:07:34 INFO - Navigate to URL - 'https://www.google'
+2025-09-02 16:07:57 INFO - Navigate to URL - 'https://www.youtube.com'
+2025-09-02 16:07:58 INFO - Waiting for page to load
+2025-09-02 16:08:05 INFO - Navigate to URL - 'https://www.youtube.com'
+2025-09-02 16:08:06 INFO - Waiting for page to load
+2025-09-02 16:08:12 INFO - Navigate to URL - 'https://www.google.com'
+2025-09-02 16:08:12 INFO - Waiting for page to load
+2025-09-02 16:08:17 INFO - Navigate to URL - 'https://www.google.com'
+2025-09-02 16:08:17 INFO - Waiting for page to load
+2025-09-02 16:08:22 INFO - Navigate to URL - 'https://www.youtube.com'
+2025-09-02 16:08:23 INFO - Waiting for page to load
+2025-09-02 16:08:29 INFO - Navigate to URL - 'https://www.youtube‑tiktok?'
+2025-09-02 16:12:01 DEBUG - Get settings from: settings.json
+2025-09-02 16:12:01 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 16:12:01 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 16:12:01 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 16:12:01 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 16:12:02 INFO - Browser 'Chrome' ready...
+2025-09-02 16:12:21 INFO - Navigate to URL - 'https://www.google.com'
+2025-09-02 16:12:22 INFO - Waiting for page to load
+2025-09-02 16:27:44 DEBUG - Get settings from: settings.json
+2025-09-02 16:27:44 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 16:27:44 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 16:27:44 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 16:27:44 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 16:27:45 INFO - Browser 'Chrome' ready...
+2025-09-02 16:28:04 INFO - Navigate to URL - 'https://www.youtube.com'
+2025-09-02 16:28:07 INFO - Waiting for page to load
+2025-09-02 16:28:26 DEBUG - Get settings from: settings.json
+2025-09-02 16:28:26 INFO - Label 'Wait element' :: Waiting for element to be displayed
+2025-09-02 16:28:26 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 16:28:26 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 16:28:26 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 16:28:26 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 16:28:27 INFO - Browser 'Chrome' ready...
+2025-09-02 16:28:30 DEBUG - Get settings from: settings.json
+2025-09-02 16:28:30 INFO - Button 'Element to click' :: Waiting for element to be clickable
+2025-09-02 16:28:30 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 16:28:30 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 16:28:30 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 16:28:30 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 16:28:31 INFO - Browser 'Chrome' ready...
+2025-09-02 16:29:01 INFO - Button 'Element to click' :: Element has not become clickable after timeout
+2025-09-02 16:29:01 INFO - Label 'Wait element' :: Waiting for element to be displayed
+2025-09-02 16:29:05 DEBUG - No elements with locator 'By.CssSelector: button.yt-spec-button-shape-next.yt-spec-button-shape-next--filled' were found in Displayed state
+2025-09-02 16:29:05 INFO - Label 'Wait element' :: Element has not become displayed after timeout
+2025-09-02 16:29:05 INFO - Button 'Element to click' :: Waiting for element to be clickable
+2025-09-02 16:29:06 INFO - Button 'Element to click' :: Element has not become clickable after timeout
+2025-09-02 16:29:24 DEBUG - Get settings from: settings.json
+2025-09-02 16:29:24 INFO - Label 'Wait element' :: Waiting for element to be displayed
+2025-09-02 16:29:24 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 16:29:24 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 16:29:24 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 16:29:24 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 16:29:25 INFO - Browser 'Chrome' ready...
+2025-09-02 16:29:27 INFO - Button 'Element to click' :: Waiting for element to be clickable
+2025-09-02 16:29:27 INFO - Button 'Element to click' :: Element has not become clickable after timeout
+2025-09-02 16:29:28 INFO - Label 'Wait element' :: Waiting for element to be displayed
+2025-09-02 16:29:28 DEBUG - Get settings from: settings.json
+2025-09-02 16:29:28 INFO - Button 'Element to click' :: Waiting for element to be clickable
+2025-09-02 16:29:28 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 16:29:28 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 16:29:28 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 16:29:28 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 16:29:29 INFO - Browser 'Chrome' ready...
+2025-09-02 16:29:30 INFO - Button 'Element to click' :: Element has not become clickable after timeout
+2025-09-02 17:01:24 DEBUG - Get settings from: settings.json
+2025-09-02 17:01:24 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 17:01:24 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 17:01:24 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 17:01:24 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 17:01:25 INFO - Browser 'Chrome' ready...
+2025-09-02 17:01:49 INFO - Navigate to URL - 'https://www.youtube.com'
+2025-09-02 17:01:51 INFO - Waiting for page to load
+2025-09-02 17:03:32 INFO - Navigate to URL - 'https://…………………………...………………………??…..……?………cons…………..……………………...……………………??……………………………t……..………………………………………………'
+2025-09-02 17:10:41 DEBUG - Get settings from: settings.json
+2025-09-02 17:10:42 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 17:10:42 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 17:10:42 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 17:10:42 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 17:10:43 INFO - Browser 'Chrome' ready...
+2025-09-02 17:10:57 INFO - Navigate to URL - 'https://www.youtube.com'
+2025-09-02 17:10:59 INFO - Waiting for page to load
+2025-09-02 17:11:09 INFO - Navigate to URL - 'https://www?'
+2025-09-02 17:11:16 INFO - Waiting for page to load
+2025-09-02 17:13:41 DEBUG - Get settings from: settings.json
+2025-09-02 17:13:41 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 17:13:41 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 17:13:41 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 17:13:41 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 17:13:42 INFO - Browser 'Chrome' ready...
+2025-09-02 17:13:55 INFO - Navigate to URL - 'https://www.youtube.com'
+2025-09-02 17:13:58 INFO - Waiting for page to load
+2025-09-02 17:14:05 INFO - Navigate to URL - 'https://www.youtube...'
+2025-09-02 17:15:09 DEBUG - Get settings from: settings.json
+2025-09-02 17:15:09 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 17:15:09 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 17:15:09 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 17:15:09 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 17:15:10 INFO - Browser 'Chrome' ready...
+2025-09-02 17:16:08 INFO - Navigate to URL - 'https://www.youtube.com'
+2025-09-02 17:16:11 INFO - Waiting for page to load
+2025-09-02 17:16:18 INFO - Navigate to URL - 'https://www...'
+2025-09-02 17:20:28 DEBUG - Get settings from: settings.json
+2025-09-02 17:20:28 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 17:20:28 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 17:20:28 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 17:20:28 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 17:20:29 INFO - Browser 'Chrome' ready...
+2025-09-02 17:20:46 INFO - Navigate to URL - 'https://www.youtube.com'
+2025-09-02 17:20:48 INFO - Waiting for page to load
+2025-09-02 17:31:06 DEBUG - Get settings from: settings.json
+2025-09-02 17:31:06 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 17:31:06 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 17:31:06 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 17:31:06 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 17:31:07 INFO - Browser 'Chrome' ready...
+2025-09-02 17:32:47 INFO - Navigate to URL - 'https://www.youtube.com'
+2025-09-02 17:32:50 INFO - Waiting for page to load
+2025-09-02 17:34:28 DEBUG - Get settings from: settings.json
+2025-09-02 17:34:28 INFO - Label 'Wait element' :: Waiting for element to be displayed
+2025-09-02 17:34:28 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 17:34:28 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 17:34:28 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 17:34:28 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 17:34:29 INFO - Browser 'Chrome' ready...
+2025-09-02 17:34:48 DEBUG - Get settings from: settings.json
+2025-09-02 17:34:48 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 17:34:48 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 17:34:48 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 17:34:48 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 17:34:50 INFO - Browser 'Chrome' ready...
+2025-09-02 17:35:03 INFO - Navigate to URL - 'https://www.youtube.com'
+2025-09-02 17:35:05 INFO - Waiting for page to load
+2025-09-02 17:35:20 DEBUG - Get settings from: settings.json
+2025-09-02 17:35:20 INFO - Button 'Element to click' :: Waiting for element to be clickable
+2025-09-02 17:35:20 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 17:35:20 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 17:35:20 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 17:35:20 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 17:35:21 INFO - Browser 'Chrome' ready...
+2025-09-02 17:38:48 DEBUG - Get settings from: settings.json
+2025-09-02 17:38:48 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 17:38:48 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 17:38:49 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 17:38:49 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 17:38:50 INFO - Browser 'Chrome' ready...
+2025-09-02 17:39:08 INFO - Navigate to URL - 'https://www.youtube.com'
+2025-09-02 17:39:10 INFO - Waiting for page to load
+2025-09-02 17:39:58 DEBUG - Get settings from: settings.json
+2025-09-02 17:39:58 INFO - Label 'Wait element' :: Waiting for element to be displayed
+2025-09-02 17:39:58 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 17:39:58 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 17:39:58 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 17:39:58 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 17:40:00 INFO - Browser 'Chrome' ready...
+2025-09-02 17:40:00 DEBUG - No elements with locator 'By.CssSelector: button.yt-spec-button-shape-next.yt-spec-button-shape-next--filled' were found in Displayed state
+2025-09-02 17:40:00 INFO - Label 'Wait element' :: Element has not become displayed after timeout
+2025-09-02 17:40:50 DEBUG - Get settings from: settings.json
+2025-09-02 17:40:51 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 17:40:51 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 17:40:51 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 17:40:51 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 17:40:52 INFO - Browser 'Chrome' ready...
+2025-09-02 17:41:05 INFO - Navigate to URL - 'https://www.youtube.com'
+2025-09-02 17:41:08 INFO - Waiting for page to load
+2025-09-02 17:41:27 DEBUG - Get settings from: settings.json
+2025-09-02 17:41:27 INFO - Label 'Wait element' :: Waiting for element to be displayed
+2025-09-02 17:41:27 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 17:41:27 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 17:41:27 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 17:41:27 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 17:41:28 INFO - Browser 'Chrome' ready...
+2025-09-02 17:41:29 DEBUG - No elements with locator 'By.CssSelector: button.yt-spec-button-shape-next.yt-spec-button-shape-next--filled' were found in Displayed state
+2025-09-02 17:41:29 INFO - Label 'Wait element' :: Element has not become displayed after timeout
+2025-09-02 17:41:29 DEBUG - Get settings from: settings.json
+2025-09-02 17:41:29 INFO - Button 'Element to click' :: Waiting for element to be clickable
+2025-09-02 17:41:29 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 17:41:29 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 17:41:29 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 17:41:29 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 17:41:30 INFO - Browser 'Chrome' ready...
+2025-09-02 17:41:48 INFO - Button 'Element to click' :: Element has not become clickable after timeout
+2025-09-02 17:41:48 INFO - Label 'Wait element' :: Waiting for element to be displayed
+2025-09-02 17:41:48 DEBUG - Get settings from: settings.json
+2025-09-02 17:41:48 INFO - Button 'Element to click' :: Waiting for element to be clickable
+2025-09-02 17:41:48 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 17:41:48 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 17:41:48 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 17:41:48 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 17:41:50 INFO - Browser 'Chrome' ready...
+2025-09-02 17:41:51 INFO - Button 'Element to click' :: Element has not become clickable after timeout
+2025-09-02 18:07:34 DEBUG - Get settings from: settings.json
+2025-09-02 18:07:35 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 18:07:35 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 18:07:35 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 18:07:35 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 18:07:36 INFO - Browser 'Chrome' ready...
+2025-09-02 18:07:53 INFO - Navigate to URL - 'https://www.youtube.com'
+2025-09-02 18:07:56 INFO - Waiting for page to load
+2025-09-02 18:09:55 DEBUG - Get settings from: settings.json
+2025-09-02 18:09:55 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 18:09:55 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 18:09:55 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 18:09:55 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 18:09:56 INFO - Browser 'Chrome' ready...
+2025-09-02 18:10:10 INFO - Navigate to URL - 'https://www.youtube.com'
+2025-09-02 18:10:13 INFO - Waiting for page to load
+2025-09-02 18:10:29 DEBUG - Get settings from: settings.json
+2025-09-02 18:10:29 INFO - Label 'Wait element' :: Waiting for element to be displayed
+2025-09-02 18:10:30 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 18:10:30 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 18:10:30 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 18:10:30 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 18:10:31 INFO - Browser 'Chrome' ready...
+2025-09-02 18:10:39 DEBUG - No elements with locator 'By.CssSelector: button.yt-spec-button-shape-next.yt-spec-button-shape-next--filled' were found in Displayed state
+2025-09-02 18:10:39 INFO - Label 'Wait element' :: Element has not become displayed after timeout
+2025-09-02 18:10:39 INFO - Button 'Element to click' :: Waiting for element to be clickable
+2025-09-02 18:11:12 DEBUG - Get settings from: settings.json
+2025-09-02 18:11:12 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 18:11:12 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 18:11:12 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 18:11:12 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 18:11:13 INFO - Browser 'Chrome' ready...
+2025-09-02 20:07:14 DEBUG - Get settings from: settings.json
+2025-09-02 20:07:14 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 20:07:14 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 20:07:14 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 20:07:14 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 20:07:16 INFO - Browser 'Chrome' ready...
+2025-09-02 20:08:33 INFO - Navigate to URL - 'https://www.youtube.com'
+2025-09-02 20:08:37 INFO - Waiting for page to load
+2025-09-02 20:09:23 DEBUG - Get settings from: settings.json
+2025-09-02 20:09:23 INFO - Label 'Wait element' :: Waiting for element to be displayed
+2025-09-02 20:09:23 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 20:09:23 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 20:09:23 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 20:09:23 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 20:09:25 INFO - Browser 'Chrome' ready...
+2025-09-02 20:10:10 DEBUG - Get settings from: settings.json
+2025-09-02 20:10:10 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 20:10:10 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 20:10:10 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 20:10:10 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 20:10:11 INFO - Browser 'Chrome' ready...
+2025-09-02 20:11:41 INFO - Navigate to URL - 'https://www.youtube.com'
+2025-09-02 20:11:44 INFO - Waiting for page to load
+2025-09-02 20:12:12 DEBUG - Get settings from: settings.json
+2025-09-02 20:12:12 INFO - Button 'Element to click' :: Waiting for element to be clickable
+2025-09-02 20:12:12 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 20:12:12 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 20:12:12 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 20:12:12 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 20:12:40 INFO - Browser 'Chrome' ready...
+2025-09-02 20:12:44 INFO - Button 'Element to click' :: Element has not become clickable after timeout
+2025-09-02 20:13:18 DEBUG - Get settings from: settings.json
+2025-09-02 20:13:18 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 20:13:18 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 20:13:18 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 20:13:18 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 20:13:19 INFO - Browser 'Chrome' ready...
+2025-09-02 20:13:28 DEBUG - Get settings from: settings.json
+2025-09-02 20:13:28 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 20:13:28 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 20:13:28 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 20:13:28 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 20:13:29 INFO - Browser 'Chrome' ready...
+2025-09-02 20:13:42 INFO - Navigate to URL - 'https://www.youtube.com'
+2025-09-02 20:13:45 INFO - Waiting for page to load
+2025-09-02 20:18:13 DEBUG - Get settings from: settings.json
+2025-09-02 20:18:13 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 20:18:13 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 20:18:13 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 20:18:13 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 20:18:14 INFO - Browser 'Chrome' ready...
+2025-09-02 20:18:26 INFO - Navigate to URL - 'https://www.youtube.com'
+2025-09-02 20:18:29 INFO - Waiting for page to load
+2025-09-02 20:18:51 DEBUG - Get settings from: settings.json
+2025-09-02 20:18:51 INFO - Button 'Element to click' :: Waiting for element to be clickable
+2025-09-02 20:18:51 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 20:18:51 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 20:18:51 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 20:18:51 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 20:18:52 INFO - Browser 'Chrome' ready...
+2025-09-02 20:19:09 INFO - Button 'Element to click' :: Element has not become clickable after timeout
+2025-09-02 20:19:10 INFO - Label 'Wait element' :: Waiting for element to be displayed
+2025-09-02 20:19:57 DEBUG - Get settings from: settings.json
+2025-09-02 20:19:58 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 20:19:58 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 20:19:58 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 20:19:58 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 20:19:59 INFO - Browser 'Chrome' ready...
+2025-09-02 20:20:14 INFO - Navigate to URL - 'https://www.youtube.com'
+2025-09-02 20:20:16 INFO - Waiting for page to load
+2025-09-02 20:20:34 DEBUG - Get settings from: settings.json
+2025-09-02 20:20:34 INFO - Button 'Element to click' :: Clicking
+2025-09-02 20:20:34 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 20:20:34 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 20:20:34 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 20:20:34 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 20:20:35 INFO - Browser 'Chrome' ready...
+2025-09-02 20:20:51 INFO - Label 'Wait element' :: Waiting for element to be displayed
+2025-09-02 20:20:51 INFO - Button 'Element to click' :: Clicking
+2025-09-02 20:20:51 INFO - Button 'Element to click' :: Clicking
+2025-09-02 20:20:52 DEBUG - Get settings from: settings.json
+2025-09-02 20:20:52 INFO - Label 'Wait element' :: Waiting for element to be displayed
+2025-09-02 20:20:52 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 20:20:52 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 20:20:52 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 20:20:52 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 20:20:53 INFO - Browser 'Chrome' ready...
+2025-09-02 20:20:54 INFO - Button 'Element to click' :: Clicking
+2025-09-02 20:20:55 DEBUG - Get settings from: settings.json
+2025-09-02 20:20:55 INFO - Button 'Element to click' :: Clicking
+2025-09-02 20:20:55 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 20:20:55 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 20:20:55 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 20:20:55 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 20:20:56 INFO - Browser 'Chrome' ready...
+2025-09-02 20:21:08 DEBUG - Get settings from: settings.json
+2025-09-02 20:21:08 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 20:21:08 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 20:21:08 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 20:21:08 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 20:21:09 INFO - Browser 'Chrome' ready...
+2025-09-02 20:21:26 INFO - Navigate to URL - 'https://www.google.com'
+2025-09-02 20:21:27 INFO - Waiting for page to load
+2025-09-02 20:21:39 INFO - Navigate to URL - 'https://www.youtube.com'
+2025-09-02 20:21:41 INFO - Waiting for page to load
+2025-09-02 20:22:01 DEBUG - Get settings from: settings.json
+2025-09-02 20:22:01 INFO - Button 'Element to click' :: Clicking
+2025-09-02 20:22:01 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 20:22:01 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 20:22:01 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 20:22:01 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 20:22:03 INFO - Browser 'Chrome' ready...
+2025-09-02 20:22:43 DEBUG - Get settings from: settings.json
+2025-09-02 20:22:43 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 20:22:43 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 20:22:43 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 20:22:43 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 20:22:44 INFO - Browser 'Chrome' ready...
+2025-09-02 20:23:01 INFO - Navigate to URL - 'https://www.youtube.com'
+2025-09-02 20:23:04 INFO - Waiting for page to load
+2025-09-02 20:23:19 DEBUG - Get settings from: settings.json
+2025-09-02 20:23:19 INFO - Button 'Element to click' :: Clicking
+2025-09-02 20:23:19 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 20:23:19 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 20:23:19 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 20:23:19 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 20:23:21 INFO - Browser 'Chrome' ready...
+2025-09-02 20:23:50 DEBUG - Get settings from: settings.json
+2025-09-02 20:23:50 INFO - Button 'Element to click' :: Clicking
+2025-09-02 20:23:50 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 20:23:50 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 20:23:50 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 20:23:50 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 20:23:51 INFO - Browser 'Chrome' ready...
+2025-09-02 20:24:21 DEBUG - Page source:
+<html><head></head><body></body></html>
+2025-09-02 20:24:21 INFO - Label 'Wait element' :: Waiting for element to be displayed
+2025-09-02 20:24:26 DEBUG - No elements with locator 'By.CssSelector: #endpoint' were found in Displayed state
+2025-09-02 20:24:26 INFO - Label 'Wait element' :: Element has not become displayed after timeout
+2025-09-02 20:24:26 INFO - Button 'Element to click' :: Clicking
+2025-09-02 20:41:31 DEBUG - Get settings from: settings.json
+2025-09-02 20:41:32 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 20:41:32 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 20:41:32 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 20:41:32 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 20:41:33 INFO - Browser 'Chrome' ready...
+2025-09-02 20:43:04 INFO - Navigate to URL - 'https://www.youtube.com'
+2025-09-02 20:43:07 INFO - Waiting for page to load
+2025-09-02 20:43:25 DEBUG - Get settings from: settings.json
+2025-09-02 20:43:28 DEBUG - Get settings from: settings.json
+2025-09-02 20:43:33 DEBUG - Get settings from: settings.json
+2025-09-02 20:45:55 DEBUG - Get settings from: settings.json
+2025-09-02 20:45:55 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 20:45:55 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 20:45:55 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 20:45:55 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 20:45:57 INFO - Browser 'Chrome' ready...
+2025-09-02 20:46:11 INFO - Navigate to URL - 'https://www.youtube.com'
+2025-09-02 20:46:14 INFO - Waiting for page to load
+2025-09-02 20:46:33 DEBUG - Get settings from: settings.json
+2025-09-02 20:46:33 DEBUG - Get settings from: settings.json
+2025-09-02 20:47:24 DEBUG - Get settings from: settings.json
+2025-09-02 20:47:45 DEBUG - Get settings from: settings.json
+2025-09-02 20:48:26 DEBUG - Get settings from: settings.json
+2025-09-02 20:48:26 DEBUG - Got browser profile options from settings file: 
+intl.accept_languages: en,
+safebrowsing.enabled: true,
+profile.default_content_settings.popups: 0,
+disable-popup-blocking: true,
+download.prompt_for_download: false,
+download.default_directory: ./downloads
+2025-09-02 20:48:26 DEBUG - Got browser capabilities from settings file: 
+selenoid:options: {
+  "enableVNC": true
+},
+unhandledPromptBehavior: default
+2025-09-02 20:48:26 DEBUG - Got excluded browser arguments from settings file: enable-automation
+2025-09-02 20:48:26 DEBUG - Got browser logging preferences from settings file: 
+Performance: All
+2025-09-02 20:48:27 INFO - Browser 'Chrome' ready...
+2025-09-02 20:48:55 INFO - Navigate to URL - 'https://www.youtube.com'
+2025-09-02 20:48:57 INFO - Waiting for page to load
+2025-09-02 20:49:02 DEBUG - Get settings from: settings.json
+2025-09-02 20:49:27 DEBUG - Get settings from: settings.json
+2025-09-02 20:49:31 DEBUG - Get settings from: settings.json

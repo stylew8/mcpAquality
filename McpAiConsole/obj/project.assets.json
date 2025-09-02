@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\vania\\Desktop\\McpAiConsole\\McpAiConsole.csproj",
+      "projectUniqueName": "C:\\Users\\vania\\Desktop\\mcpAquality\\McpAiConsole\\McpAiConsole.csproj",
       "projectName": "McpAiConsole",
-      "projectPath": "C:\\Users\\vania\\Desktop\\McpAiConsole\\McpAiConsole.csproj",
+      "projectPath": "C:\\Users\\vania\\Desktop\\mcpAquality\\McpAiConsole\\McpAiConsole.csproj",
       "packagesPath": "C:\\Users\\vania\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\vania\\Desktop\\McpAiConsole\\obj\\",
+      "outputPath": "C:\\Users\\vania\\Desktop\\mcpAquality\\McpAiConsole\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

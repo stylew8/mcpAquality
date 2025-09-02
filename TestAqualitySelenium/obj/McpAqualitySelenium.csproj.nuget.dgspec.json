@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\vania\\Desktop\\TestAqualitySelenium\\McpAqualitySelenium.csproj": {}
+    "C:\\Users\\vania\\Desktop\\mcpAquality\\TestAqualitySelenium\\McpAqualitySelenium.csproj": {}
   },
   "projects": {
-    "C:\\Users\\vania\\Desktop\\TestAqualitySelenium\\McpAqualitySelenium.csproj": {
+    "C:\\Users\\vania\\Desktop\\mcpAquality\\TestAqualitySelenium\\McpAqualitySelenium.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\vania\\Desktop\\TestAqualitySelenium\\McpAqualitySelenium.csproj",
+        "projectUniqueName": "C:\\Users\\vania\\Desktop\\mcpAquality\\TestAqualitySelenium\\McpAqualitySelenium.csproj",
         "projectName": "McpAqualitySelenium",
-        "projectPath": "C:\\Users\\vania\\Desktop\\TestAqualitySelenium\\McpAqualitySelenium.csproj",
+        "projectPath": "C:\\Users\\vania\\Desktop\\mcpAquality\\TestAqualitySelenium\\McpAqualitySelenium.csproj",
         "packagesPath": "C:\\Users\\vania\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\vania\\Desktop\\TestAqualitySelenium\\obj\\",
+        "outputPath": "C:\\Users\\vania\\Desktop\\mcpAquality\\TestAqualitySelenium\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

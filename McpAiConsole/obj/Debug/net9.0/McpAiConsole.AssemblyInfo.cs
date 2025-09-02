@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("McpAiConsole")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+533b121ecaa3ade630a3c51adf2aa1c6c95f4dbd")]
 [assembly: System.Reflection.AssemblyProductAttribute("McpAiConsole")]
 [assembly: System.Reflection.AssemblyTitleAttribute("McpAiConsole")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

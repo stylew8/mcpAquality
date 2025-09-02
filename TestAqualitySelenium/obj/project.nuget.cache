@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "lda7fRWY67U=",
+  "dgSpecHash": "4/SkUf7TMNA=",
   "success": true,
-  "projectFilePath": "C:\\Users\\vania\\Desktop\\TestAqualitySelenium\\McpAqualitySelenium.csproj",
+  "projectFilePath": "C:\\Users\\vania\\Desktop\\mcpAquality\\TestAqualitySelenium\\McpAqualitySelenium.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\vania\\.nuget\\packages\\anglesharp\\1.1.2\\anglesharp.1.1.2.nupkg.sha512",
     "C:\\Users\\vania\\.nuget\\packages\\aquality.selenium\\4.26.0\\aquality.selenium.4.26.0.nupkg.sha512",
